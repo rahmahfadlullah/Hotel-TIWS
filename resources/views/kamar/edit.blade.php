@@ -20,7 +20,6 @@
         animation: fadeIn 0.5s ease;
     }
 
-    
     @keyframes fadeIn {
         from { opacity: 0; transform: translateY(10px); }
         to   { opacity: 1; transform: translateY(0); }
@@ -51,6 +50,8 @@
     .btn-outline-primary {
         border-color: var(--coklat);
         color: var(--coklat-dark);
+        border-radius: 10px;
+        font-weight: 600;
     }
 
     .btn-outline-primary:hover {
@@ -71,13 +72,11 @@
 
 <div class="edit-wrapper">
 
-    
-
     <h3 class="mb-4 d-flex align-items-center" style="font-weight:700; color:var(--coklat-dark);">
         <i class="bi bi-door-open me-2"></i> Edit Data Kamar
     </h3>
 
-    <a href="{{ route('kamar.index') }}" class="btn btn-outline-primary mb-3 d-inline-flex align-items-center" style="font-weight: 600; border-radius: 10px;">
+    <a href="{{ route('kamar.index') }}" class="btn btn-outline-primary mb-3 d-inline-flex align-items-center">
         <i class="bi bi-arrow-left-circle me-1"></i> Kembali
     </a>
 
@@ -90,9 +89,9 @@
                 <label><i class="bi bi-tag"></i> Room Type</label>
                 <select name="id_kategori" class="form-control mb-3">
                     @foreach($kategori as $k)
-                    <option value="{{ $k->id }}" {{ $data->id_kategori == $k->id ? 'selected' : '' }}>
-                        {{ $k->nama }}
-                    </option>
+                        <option value="{{ $k->id }}" {{ $data->id_kategori == $k->id ? 'selected' : '' }}>
+                            {{ $k->nama }}
+                        </option>
                     @endforeach
                 </select>
             </div>
@@ -121,16 +120,14 @@
                 <label><i class="bi bi-people"></i> Kapasitas</label>
                 <input type="number" name="kapasitas_kamar" value="{{ $data->kapasitas_kamar }}" class="form-control mb-3">
             </div>
-@csrf
-        @method('PUT')
 
-        <div class="row row-gap">
             <div class="col-md-4">
                 <label><i class="bi bi-cash-coin"></i> Harga</label>
                 <div class="input-group mb-4">
                     <span class="input-group-text" style="background:var(--cream-dark); border:none;">Rp.</span>
-                    <input type="text" id="harga" class="form-control" value="{{ number_format($data->harga,0,',','.') }}">
-                    <input type="hidden" id="harga_numeric" name="harga" value="{{ $data->harga }} ">
+                    <input type="text" id="harga" class="form-control"
+                           value="{{ number_format($data->harga,0,',','.') }}">
+                    <input type="hidden" id="harga_numeric" name="harga" value="{{ $data->harga }}">
                 </div>
             </div>
 
@@ -151,19 +148,12 @@
             </div>
         </div>
 
-
         <button class="btn btn-primary mt-3">
             <i class="bi bi-save2 me-1"></i> Update
         </button>
     </form>
 
 </div>
-
-<style>
-    body {
-        padding-top: 20px !important;
-    }
-</style>
 
 <script>
     const hargaInput = document.getElementById('harga');

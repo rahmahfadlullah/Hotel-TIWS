@@ -17,9 +17,8 @@
         --border: #c9b6a7;
     }
 
-    /* Background halaman + jarak dari header */
     .page-wrapper{
-        margin-top: 65px; /* Jarak dari header */
+        margin-top: 65px; 
         padding: 30px;
         overflow: hidden;
 
@@ -29,7 +28,6 @@
         animation: fadeIn 0.6s ease;
     }
 
-    /* TITLE */
     h2 {
         background: var(--coklat-soft);
         padding: 12px 18px;
@@ -47,11 +45,10 @@
         color: var(--coklat-dark);
     }
 
-    /* FORM BOX DIPERKECIL */
     .form-box{
         background: linear-gradient(160deg, var(--cream), var(--cream2));
-        width: 55%;                   /* DIPERKECIL */
-        margin: auto;                 /* di tengah */
+        width: 55%;                  
+        margin: auto;              
         padding: 22px;
         border-radius: 18px;
         border: 2px solid var(--border);
@@ -65,14 +62,12 @@
         to   { opacity: 1; transform: translateY(0); }
     }
 
-    /* LABEL */
     label{
         margin-top: 10px;
         font-weight: 600;
         color: var(--coklat-dark);
     }
 
-    /* INPUT */
     .form-control{
         background: #f5ebe3;
         border: 1px solid var(--border);
@@ -90,8 +85,6 @@
     textarea.form-control{
         height: 110px;
     }
-
-    /* BUTTON UPDATE */
     .btn-update{
         margin-top: 20px;
         background: var(--coklat);
@@ -110,8 +103,6 @@
         background: var(--coklat-dark);
         transform: scale(1.05);
     }
-
-    /* BUTTON KEMBALI */
     .btn-back{
         margin-top: 12px;
         background: #d2c3b5;

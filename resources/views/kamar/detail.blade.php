@@ -57,19 +57,19 @@
 
 <style>
 
-    /* HEADER FIX */
+
     .page-fix-top {
         height: 40px;
         width: 100%;
     }
 
-    /* BACKGROUND */
+    
     .page-background {
         background: linear-gradient(140deg, #f4f1ec, #eee8df, #e6ded3);
         border-radius: 18px;
     }
 
-    /* CARD UTAMA */
+    
     .detail-card {
         background: #faf7f3;
         border-radius: 18px;
@@ -83,9 +83,7 @@
         font-weight: bold;
     }
 
-    /* =======================
-        SLIDER FOTO
-    ==========================*/
+    
     .slider-container {
         display: flex;
         align-items: center;
@@ -132,7 +130,7 @@
         background: #5d4738;
     }
 
-    /* TABLE DETAIL */
+    
     .detail-table th {
         width: 180px;
         color: #5a4636;
@@ -144,7 +142,6 @@
         font-weight: 500;
     }
 
-    /* BUTTON BACK */
     .btn-back {
         background: linear-gradient(45deg, #7b5f4b, #a08974);
         color: white;

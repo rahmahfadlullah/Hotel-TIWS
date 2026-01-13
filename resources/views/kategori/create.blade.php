@@ -7,21 +7,19 @@
 
 {{-- ==== STYLE ==== --}}
 <style>
-    /* Background halaman */
     body {
-        background: linear-gradient(135deg, #f2e9dc, #e9dfd2, #dcd3c9); /* cream abu */
+        background: linear-gradient(135deg, #f2e9dc, #e9dfd2, #dcd3c9); 
         background-size: cover;
         padding: 20px;
     }
 
-    /* Container Form */
     .form-box {
-        background: linear-gradient(160deg, #f1e5d6, #e8dac7, #d7c8b8); /* cream coklat muda */
+        background: linear-gradient(160deg, #f1e5d6, #e8dac7, #d7c8b8); 
         padding: 25px;
         border-radius: 16px;
         box-shadow: 0 0 15px rgba(150, 130, 100, 0.2);
         animation: fadeIn 0.6s ease;
-        color: #4a3b2c; /* coklat tua */
+        color: #4a3b2c;
         border: 2px solid #cbbba5;
     }
 
@@ -31,25 +29,25 @@
     }
 
     h2 {
-        background: linear-gradient(90deg, #e8dccb, #f3e9dd); /* soft cream */
+        background: linear-gradient(90deg, #e8dccb, #f3e9dd); 
         padding: 10px 16px;
         border-radius: 14px;
         display: inline-flex;
         align-items: center;
         gap: 8px;
         box-shadow: 0 0 10px rgba(160, 150, 130, 0.3);
-        color: #5b4a3b !important; /* coklat elegan */
+        color: #5b4a3b !important; 
         font-size: 1.2rem;
     }
 
     label {
         margin-top: 12px;
         font-weight: 600;
-        color: #6a5847; /* coklat medium */
+        color: #6a5847; 
     }
 
     .form-control {
-        background: #f0e6d8; /* cream */
+        background: #f0e6d8;
         border: 1px solid #c5b6a5; 
         color: #4a3b2c;
         border-radius: 10px;
@@ -66,10 +64,9 @@
         height: 120px;
     }
 
-    /* BUTTON */
     .btn-save {
         margin-top: 20px;
-        background: linear-gradient(45deg, #b39a7c, #cbb79f); /* coklat soft */
+        background: linear-gradient(45deg, #b39a7c, #cbb79f); 
         border: none;
         padding: 10px 25px;
         color: #fff;
@@ -111,5 +108,4 @@
 </form>
 
 </div>
-
 @endsection

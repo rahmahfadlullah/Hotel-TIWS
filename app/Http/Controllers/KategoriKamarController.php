@@ -27,7 +27,8 @@ class KategoriKamarController extends Controller
 
         KategoriKamar::create($request->all());
 
-        return redirect()->route('kategori.index')->with('success', 'Data berhasil ditambahkan.');
+        return redirect()->route('kategori.index')
+                         ->with('success', 'Data berhasil ditambahkan.');
     }
 
     public function edit($id)
@@ -39,19 +40,22 @@ class KategoriKamarController extends Controller
     public function update(Request $request, $id)
     {
         $request->validate([
-            'nama' => 'required'
+            'nama' => 'required',
+            'deskripsi' => 'nullable'
         ]);
 
         $data = KategoriKamar::findOrFail($id);
         $data->update($request->all());
 
-        return redirect()->route('kategori.index')->with('success', 'Data berhasil diupdate.');
+        return redirect()->route('kategori.index')
+                         ->with('success', 'Data berhasil diperbarui.');
     }
 
     public function destroy($id)
     {
         KategoriKamar::destroy($id);
 
-        return redirect()->route('kategori.index')->with('success', 'Data berhasil dihapus.');
+        return redirect()->route('kategori.index')
+                         ->with('success', 'Data berhasil dihapus.');
     }
 }

@@ -31,7 +31,7 @@
                     <div class="icon-wrapper cute-icon-2">🗂️</div>
                     <div>
                         <h6 class="label">Total Tipe Kamar</h6>
-                        <h3 class="value counter" data-count="{{ $totalTipe ?? 0 }}">0</h3>
+                        <h3 class="value counter" data-count="{{ $totalKategori }}">0</h3>
                     </div>
                 </div>
             </div>
@@ -55,13 +55,11 @@
 </div>
 
 <style>
-
-    /* === BACKGROUND === */
+ 
     body {
         background: linear-gradient(135deg, #efe7db, #e7ddcf, #dcd3c9) !important;
     }
 
-    /* === CARDS === */
     .dashboard-card {
         border-radius: 20px;
         padding: 25px;
@@ -79,7 +77,6 @@
         box-shadow: 0 15px 30px rgba(0,0,0,0.10);
     }
 
-    /* === ICONS === */
     .icon-wrapper {
         width: 62px;
         height: 62px;
@@ -95,7 +92,6 @@
     .cute-icon-2 { background: #c7b29c; }
     .cute-icon-3 { background: #d8c3a1; }
 
-    /* Text */
     .label {
         font-size: 15px;
         font-weight: 600;
@@ -111,7 +107,6 @@
 </style>
 
 <script>
-    // Counter animation
     document.querySelectorAll('.counter').forEach(el => {
         let count = 0;
         const target = +el.getAttribute('data-count');

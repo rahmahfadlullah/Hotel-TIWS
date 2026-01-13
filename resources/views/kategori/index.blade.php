@@ -68,13 +68,9 @@
 
    .page-background {
     background: linear-gradient(160deg, #f7f3ef, #f3ede7, #e9e4df);
-    border-radius: 22px; /* tetap ada lengkungan */
+    border-radius: 22px; 
     box-shadow: 0 0 20px rgba(120, 98, 78, 0.25);
     animation: fadeInPage 0.6s ease;
-
-    /* spasi agar tidak menempel ke header */
-    margin-top: 65px; /* beri jarak ke header "TIWS Hotel Admin" */
-    padding: 30px;
     overflow: hidden;
 }
 
@@ -83,13 +79,11 @@
         to   { opacity: 1; transform: translateY(0); }
     }
 
-    /* JUDUL */
     .page-title {
         color: var(--coklat-dark);
         font-weight: 700;
     }
 
-    /* Tabel */
     .custom-table {
         width: 100%;
         border-radius: 14px;
@@ -121,7 +115,6 @@
         box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     }
 
-    /* Tombol Tambah */
     .btn-add {
         background: linear-gradient(45deg, #b29982, #c7b39e);
         color: #3d2e22;
@@ -136,7 +129,6 @@
         box-shadow: 0 0 10px rgba(78, 63, 49, 0.5);
     }
 
-    /* Tombol Edit */
     .btn-edit {
         background: #c9b8a7;
         border: none;
@@ -150,7 +142,6 @@
         transform: scale(1.05);
     }
 
-    /* Tombol Delete */
     .btn-delete {
         background: #b37b5b;
         border: none;
